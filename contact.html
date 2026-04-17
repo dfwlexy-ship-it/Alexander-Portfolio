@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title> My Contact</title>
+     <style>
+        @media (max-width: 600px){
+            .projects {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        .contactus{
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            justify-content: flex-start;
+            background-color: black;
+            align-items: center;
+            width:500px;
+            max-width: 100%;max-height: 100%;
+        }
+        .contactus label{
+            color: white;
+        }
+         h1 {
+                color: red;
+                text-align: center;
+            }
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+                padding: 0;
+            }
+           .navplace{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                align-items: center;
+                direction:ltr;
+                flex-direction: row;
+               background-color: black;
+               padding: 20px;
+               gap:100px;
+            }
+            .navplace a{
+                color: white;
+                text-decoration: none;
+                font-size:25px;
+            }
+            .navplace a:hover{
+                color:blue;
+            p {
+                text-align: center;
+            }
+     </style>
+</head>
+
+<body>
+
+    <nav class="navplace">
+       <a href="index.html">Home</a>
+       <a href="proflie.html" target="_self">Profile</a>
+       <a href="projects.html">project</a>
+       <a href="contact.html">contact</a>
+    </nav>
+
+     <h1>Contact Me</h1>
+     <p>Please kindly contact me.</p>
+     
+     <div class="contactus">
+    <fieldset>
+     <form>
+        <label>Username</label><br></br>
+        <input type="text" placeholder="Your Name">
+        <label>Email</label>
+        <input type="email" placeholder="Your Email"><br></br>
+        <textarea placeholder=" your message"></textarea><br></br>
+        <br>
+        <button>Submit</button>
+    </form>
+    </fieldset>
+    </div>
+    </body>
+    </html>
